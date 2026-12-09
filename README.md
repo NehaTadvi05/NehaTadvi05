@@ -1,82 +1,59 @@
-<h1 align="center">Hey, I'm Neha Tadvi 👋</h1>
+<div align="center">
 
-<h3 align="center">MSc IT Student | Aspiring Software Developer</h3>
+# hey, i'm neha! 🌷
 
-<p align="center">
-  💻 Exploring Technology | Building Skills | Growing Every Day
-</p>
+*learning, building, and figuring things out one step at a time.*
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=500&lines=Curious+Learner;Exploring+AI%2FML;Aspiring+Software+Developer;Always+Learning+Something+New!" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&pause=1000&color=C084FC&center=true&vCenter=true&width=450&lines=MSc+IT+student;Curious+about+technology;Exploring+AI%2FML+%26+software+development" alt="Typing SVG" />
+
+</div>
 
 ---
 
-## 👩‍💻 About Me
+### ♡ a little about me
 
-- 🎓 Currently pursuing MSc IT at Dhirubhai Ambani University (DAU).
-- 🎓 Completed Bachelor's in IT from GLS University with **8.4 CGPA**.
-- 💡 Exploring different areas of technology and software development.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🌱 Currently improving my programming and problem-solving skills.
-- 🌏 Open to international learning and internship opportunities.
-- 🚀 Excited to learn, build projects and explore new technologies.
+- 🎓 MSc IT student at **Dhirubhai Ambani University**
+- 🌸 Graduated in IT from GLS University with an **8.4 CGPA**
+- 💻 Currently learning and exploring software development
+- 🤍 Curious about AI/ML and new technologies
+- 🌱 Always trying to learn something new and improve along the way
 
-## 🛠️ Technologies & Tools
-
-**Programming Languages**
+### ✿ things i've worked with
 
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-CDC1FF?style=flat-square&logo=c&logoColor=333333" />
+  <img src="https://img.shields.io/badge/C++-DCC6F2?style=flat-square&logo=cplusplus&logoColor=333333" />
+  <img src="https://img.shields.io/badge/Java-F8C8DC?style=flat-square&logo=openjdk&logoColor=333333" />
+  <img src="https://img.shields.io/badge/SQL-E8C7D8?style=flat-square&logo=postgresql&logoColor=333333" />
+  <img src="https://img.shields.io/badge/PostgreSQL-C5D5F2?style=flat-square&logo=postgresql&logoColor=333333" />
+  <img src="https://img.shields.io/badge/MySQL-D6C8F5?style=flat-square&logo=mysql&logoColor=333333" />
+  <img src="https://img.shields.io/badge/Linux-E8D5C4?style=flat-square&logo=linux&logoColor=333333" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-F8C8DC?style=flat-square&logo=github&logoColor=333333" />
 </p>
 
-**Databases**
+### 🌷 a project i've worked on
+
+**EV Charging Station Management System**
+
+A team project focused on managing EV charging stations, bookings, charging sessions and payments.
+
+- Java & Java Swing
+- JDBC
+- PostgreSQL
+
+### ♡ let's connect
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**Tools & Technologies**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
-## 🚀 Projects
-
-### ⚡ EV Charging Station Management System (EVCSMS)
-
-A database management project designed to manage electric vehicle charging stations, bookings, charging sessions, payments and users.
-
-**Technologies:** Java, Java Swing, JDBC, PostgreSQL.
-
-## 🌱 Currently Exploring
-
-- Artificial Intelligence & Machine Learning
-- Data Structures & Algorithms
-- Software Development
-- Database Management
-- Git & GitHub
-
-## 🌐 Connect With Me
-
-<p align="left">
   <a href="https://www.linkedin.com/in/neha-tadvi-502999344">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-DCC6F2?style=flat-square&logo=linkedin&logoColor=333333" />
   </a>
   <a href="mailto:nehatdavi05@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-F8C8DC?style=flat-square&logo=gmail&logoColor=333333" />
   </a>
 </p>
 
----
+<div align="center">
 
-<p align="center">
-  ✨ Always curious, always learning, always growing.
-</p>
+*୨୧ growing at my own pace, and enjoying the process.*
+
+</div>
